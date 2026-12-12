@@ -1,0 +1,191 @@
+{
+ "_note": "A country is crawled only when verified is true, after its urls are checked by hand. A source is a page url, or a listing {list, link (regex of the announcement links), base, take}. follows: countries adopting another's announcement (only when the country states it). status: what the official site offers.",
+ "countries": {
+  "SA": {
+   "name": "السعودية",
+   "body": "المحكمة العليا، بياناتها الرسمية في جريدة أم القرى (الجريدة الرسمية)",
+   "tested": "قُرئ إعلانا رمضان وشوال 1447 صحيحين: 2026-02-18 و2026-03-20",
+   "verified": true,
+   "sources": [
+    {
+     "list": "https://www.uqn.gov.sa/news/official-statements",
+     "link": "/news/official-statements/\\d+",
+     "base": "https://www.uqn.gov.sa",
+     "take": 12
+    }
+   ]
+  },
+  "EG": {
+   "name": "مصر",
+   "body": "دار الإفتاء المصرية",
+   "tested": "قُرئ بيانا رمضان وشوال 1447 صحيحين: 2026-02-19 و2026-03-20",
+   "verified": true,
+   "sources": [
+    {
+     "list": "https://www.dar-alifta.org/ar/articles",
+     "link": "/ar/articles/details/\\d+",
+     "base": "https://www.dar-alifta.org",
+     "take": 15
+    }
+   ]
+  },
+  "MA": {
+   "name": "المغرب",
+   "body": "وزارة الأوقاف والشؤون الإسلامية",
+   "tested": "الصفحة الرئيسية ثابتة وفيها البلاغات بصيغة PDF؛ لم يُختبر إعلان هلال بعد",
+   "verified": true,
+   "sources": [
+    "https://www.mapexpress.ma/ar/?s=%D9%81%D8%A7%D8%AA%D8%AD+%D8%B4%D9%87%D8%B1&feed=rss2",
+    "https://www.mapexpress.ma/ar/?s=%D8%B9%D9%8A%D8%AF+%D8%A7%D9%84%D9%81%D8%B7%D8%B1&feed=rss2",
+    {
+     "page": "https://www.habous.gov.ma/",
+     "attach": "\\.pdf",
+     "attach_take": 4
+    }
+   ],
+   "status": "بلاغات الوزارة كما تنقلها وكالة المغرب العربي للأنباء (لاماب)، من خلاصة البحث RSS «فاتح شهر» و«عيد الفطر» (تحفظ أرشيف سنوات بصفحات &paged=N). قُرئت 14 بلاغًا من جمادى الأولى 1447 إلى جمادى الآخرة 1448 صحيحة (tests/test_morocco.py). فيسبوك الوزارة لا يُزحف."
+  },
+  "JO": {
+   "name": "الأردن",
+   "body": "دائرة الإفتاء العام: قرارات مجلس الإفتاء (قرار لكل هلال)",
+   "tested": "قُرئ قرار رمضان 1447 صحيحًا: 2026-02-19",
+   "verified": true,
+   "sources": [
+    {
+     "list": "https://www.aliftaa.jo/rss.aspx",
+     "link": "/decision/\\d+/[^'\"]*هلال[^'\"]*",
+     "base": "https://www.aliftaa.jo",
+     "take": 6
+    }
+   ]
+  },
+  "PK": {
+   "name": "باكستان",
+   "body": "وزارة الشؤون الدينية (لجنة رؤية الهلال المركزية)",
+   "verified": false,
+   "sources": [],
+   "status": "تنشر خبرًا لكل شهر هجري في mora.gov.pk/LatestNews، لكن نص البلاغ صورة واتساب: يحتاج قراءة الصور (OCR)"
+  },
+  "TN": {
+   "name": "تونس",
+   "body": "ديوان الإفتاء",
+   "verified": false,
+   "sources": [],
+   "status": "له RSS (diwanalifta.pm.gov.tn/ar/rss.xml) لكنه لا يحوي بلاغات هلال حاليًا؛ يُراقب في رمضان القادم"
+  },
+  "PS": {
+   "name": "فلسطين",
+   "body": "دار الإفتاء الفلسطينية",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "MY": {
+   "name": "ماليزيا",
+   "body": "JAKIM",
+   "verified": false,
+   "sources": [],
+   "status": "صفحة Cerapan Hilal Malaysia بالملايوية (islam.gov.my/ms/solat-masjid/cerapan-hilal-malaysia)؛ يحتاج قارئًا بالملايوية"
+  },
+  "TR": {
+   "name": "تركيا",
+   "body": "رئاسة الشؤون الدينية (ديانت)",
+   "verified": true,
+   "sources": [],
+   "status": "محسوب لا مقروء: التقويم الهجري الموحد (مؤتمر إسطنبول 2016)، طابق تواريخ ديانت في رمضان وشوال وذي الحجة 1445–1447 (tests/turkey_check.py)"
+  },
+  "OM": {
+   "name": "عُمان",
+   "body": "وزارة الأوقاف والشؤون الدينية",
+   "verified": false,
+   "sources": [],
+   "status": "لا تتبع السعودية دائمًا (خالفت في رمضان 1447 وأعلنت مسبقًا بالحساب)؛ موقع الوزارة ووكالة الأنباء العمانية يُبنيان بجافاسكربت"
+  },
+  "AE": {
+   "name": "الإمارات",
+   "body": "الهيئة العامة للشؤون الإسلامية / مجلس الإفتاء",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "DZ": {
+   "name": "الجزائر",
+   "body": "وزارة الشؤون الدينية والأوقاف",
+   "verified": false,
+   "sources": [],
+   "status": "الموقع لم يُفتح من هنا (حجب أو يعمل بجافاسكربت أو تعذّر الاتصال)؛ يُجرَّب من خادم GitHub"
+  },
+  "ID": {
+   "name": "إندونيسيا",
+   "body": "وزارة الشؤون الدينية (Kemenag)",
+   "verified": false,
+   "sources": [],
+   "status": "الموقع لم يُفتح من هنا (حجب أو يعمل بجافاسكربت أو تعذّر الاتصال)؛ يُجرَّب من خادم GitHub"
+  },
+  "LY": {
+   "name": "ليبيا",
+   "body": "الهيئة العامة للأوقاف",
+   "verified": false,
+   "sources": [],
+   "status": "الموقع لم يُفتح من هنا (حجب أو يعمل بجافاسكربت أو تعذّر الاتصال)؛ يُجرَّب من خادم GitHub"
+  },
+  "SD": {
+   "name": "السودان",
+   "body": "وزارة الشؤون الدينية",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "IQ": {
+   "name": "العراق",
+   "body": "ديوان الوقف السني",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "QA": {
+   "name": "قطر",
+   "body": "وزارة الأوقاف / العدل والشؤون الإسلامية",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "KW": {
+   "name": "الكويت",
+   "body": "وزارة الأوقاف / العدل والشؤون الإسلامية",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  },
+  "BH": {
+   "name": "البحرين",
+   "body": "وزارة الأوقاف / العدل والشؤون الإسلامية",
+   "verified": false,
+   "sources": [],
+   "status": "تتبع السعودية (follows) حتى يوجد مصدر خاص مقروء"
+  }
+ },
+ "follows": {
+  "AE": "SA",
+  "QA": "SA",
+  "KW": "SA",
+  "BH": "SA",
+  "YE": "SA",
+  "LB": "SA",
+  "SD": "SA",
+  "SO": "SA",
+  "DJ": "SA",
+  "PS": "SA",
+  "IQ": "SA"
+ },
+ "crosscheck": {
+  "name": "مركز الفلك الدولي",
+  "url": "https://astronomycenter.net/Articleslist/1/News",
+  "use": "ليس مصدرًا للتواريخ: يُقارن به ما قرأه الزاحف وينبّه عند الخلاف (لاحقًا)"
+ },
+ "computed": {
+  "_note": "verified-by-hand list; a country is computed only when listed here",
+  "TR": "unified-2016"
+ },
+ "follows_evidence": "هذه الدول أعلنت نفس يوم السعودية في رمضان 1446 (1 مارس 2025) ورمضان 1447 (18 فبراير 2026) وذي الحجة 1446 (28 مايو 2025) حسب تغطيات الإعلانات. العراق: ديوان الوقف السني (مرجعية الشيعة قد تخالف). عُمان مستثناة: خالفت في رمضان 1447. بلاغ الدولة الخاص، إن قُرئ، يغلب التبعية. وكالات أنباء الخليج (وام، كونا، بنا، العمانية) تُبنى بجافاسكربت فلم تُزحف بعد."
+}

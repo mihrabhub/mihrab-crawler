@@ -1,0 +1,39 @@
+name: crawl
+on:
+  schedule:
+    # Every 15 minutes; window.py stops the run within seconds outside a month's turn (Umm al-Qura day 28 to
+    # three days after day 29), except one daily run as a safety net.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || python3 window.py; then echo go=1 >> "$GITHUB_OUTPUT"; else echo go=0 >> "$GITHUB_OUTPUT"; fi
+      - if: steps.gate.outputs.go == '1'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.gate.outputs.go == '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-ara tesseract-ocr-eng tesseract-ocr-fra tesseract-ocr-msa tesseract-ocr-tur tesseract-ocr-urd
+      - if: steps.gate.outputs.go == '1'
+        run: python -m unittest discover -s tests
+      - if: steps.gate.outputs.go == '1'
+        run: python tests/turkey_check.py
+      - if: steps.gate.outputs.go == '1'
+        run: python crawl.py
+      - if: steps.gate.outputs.go == '1'
+        name: commit
+        run: |
+          git config user.name "mihrab-hijri bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add months.json offsets.json
+          git diff --cached --quiet || git commit -m "months: $(date -u +%F)" && git pull --rebase -q && git push
