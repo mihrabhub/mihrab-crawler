@@ -7,13 +7,79 @@
 - LY FAIL <urlopen error [Errno -2] Name or service not known>
 - SD FAIL <urlopen error [Errno -2] Name or service not known>
 - IQ FAIL <urlopen error [Errno -3] Temporary failure in name resolution>
-- MA OK 14894B moon-words=0 files=['https://www.habous.gov.ma/assets/img/jaizat-hurufiya-11.jpg', 'https://www.habous.gov.ma/assets/docs/balagh-jaizat-hurufiya-11.pdf', 'https://www.habous.gov.ma/assets/docs/dalil-jaizat-hurufiya-11.pdf', 'https://www.habous.gov.ma/assets/img/qurat-al-hajj-1449.jpg', 'https://www.habous.gov.ma/assets/docs/khotba-2026-12-04.pdf', 'https://www.habous.gov.ma/assets/docs/ilan-kafaa-mihaniya-2026.pdf', 'https://www.habous.gov.ma/assets/docs/lawaih-kafaa-mihaniya-2026.pdf', 'https://www.habous.gov.ma/assets/docs/qarar-65-masalih-anshita-ilmiya-2026.pdf']
+- MA OK 15843B moon-words=0 files=['https://www.habous.gov.ma/assets/img/fatih-rajab-1448.jpg', 'https://www.habous.gov.ma/assets/img/khotba-2026-12-11.jpg', 'https://www.habous.gov.ma/assets/docs/khotba-2026-12-11.pdf', 'https://www.habous.gov.ma/assets/img/jaizat-hurufiya-11.jpg', 'https://www.habous.gov.ma/assets/docs/balagh-jaizat-hurufiya-11.pdf', 'https://www.habous.gov.ma/assets/docs/dalil-jaizat-hurufiya-11.pdf', 'https://www.habous.gov.ma/assets/img/qurat-al-hajj-1449.jpg', 'https://www.habous.gov.ma/assets/docs/ilan-kafaa-mihaniya-2026.pdf']
 - TN OK 107149B moon-words=0 files=['https://diwanalifta.pm.gov.tn/sites/default/files/styles/image_actu_direction/public/2022-02/presid79.jpg?itok=RcVi3qY1', 'https://diwanalifta.pm.gov.tn/sites/default/files/styles/image_service/public/2024-12/service2.png?itok=1AqQRKEo', 'http://diwanalifta.pm.gov.tn/sites/default/files/2021-03/31898522_2017636834975305_996927184314564608_n.jpg', 'https://diwanalifta.pm.gov.tn/sites/default/files/styles/photo_direction_block/public/2021-03/31898522_2017636834975305_996927184314564608_n.jpg?itok=74z0ghXs', 'http://diwanalifta.pm.gov.tn/sites/default/files/2021-03/50879425_2542332442505739_5946841276006531072_o.jpg', 'https://diwanalifta.pm.gov.tn/sites/default/files/styles/photo_direction_block/public/2021-03/50879425_2542332442505739_5946841276006531072_o.jpg?itok=hR3DG1Q_', 'http://diwanalifta.pm.gov.tn/sites/default/files/2021-03/50836359_2542335415838775_1866434933908570112_o.jpg', 'https://diwanalifta.pm.gov.tn/sites/default/files/styles/photo_direction_block/public/2021-03/50836359_2542335415838775_1866434933908570112_o.jpg?itok=giYBcpk3']
 - QA OK 77401B moon-words=0 files=[]
 - KW FAIL <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
-- PS OK 62479B moon-words=0 files=['https://www.darifta.ps/imghead/h2.png', 'https://www.darifta.ps/majles/knowmaj.pdf', 'https://www.darifta.ps/upload/6-12-2026.jpg', 'https://www.darifta.ps/upload/1-12-2026.jpg', 'https://www.darifta.ps/uppic/2386_111.jpg', 'https://www.darifta.ps/photoarchive/album/album/albums/596/1.jpg', 'https://www.darifta.ps/photoarchive/album/album/albums/595/1.jpg', 'https://www.darifta.ps/news/upload/13-9-2026.jpg']
+- PS OK 62293B moon-words=0 files=['https://www.darifta.ps/imghead/h2.png', 'https://www.darifta.ps/majles/knowmaj.pdf', 'https://www.darifta.ps/uppic/9482_IMG_1316.jpeg', 'https://www.darifta.ps/upload/6-12-2026.jpg', 'https://www.darifta.ps/upload/1-12-2026.jpg', 'https://www.darifta.ps/uppic/2386_111.jpg', 'https://www.darifta.ps/photoarchive/album/album/albums/596/1.jpg', 'https://www.darifta.ps/photoarchive/album/album/albums/595/1.jpg']
 
 ## Pakistan (image statements)
+### https://mora.gov.pk/SiteImage/Misc/files/WhatsApp%20Image%202026-12-11%20at%2010_16_32%20AM.jpeg
+```
+TO BE PUBLISHED IN THE NEXT
+ISSUE OF THE GAZETTE OF PAKISTAN
+
+SEERA CEE UP FARIS TAN
+
+GOVERNMENT OF PAKISTAN
+MINISTRY OF RELIGIOUS AFFAIRS
+AND INTERFAITH HARMONY
+
+94
+
+Islamabad, the 10" December, 2026
+NOTIFICATION
+
+No. F. 10(1)/DD (0)/2016. In pursuance of the decision of the
+Chairman Central Ruet-e-Hilal Committee, in its meeting held today, the
+Federal Government in the Ministry of Religious Affairs and Interfaith
+Harmony Islamabad, hereby announces that the moon of Rajab 1448 AH
+
+has been sighted. Therefore, the 1“ Rajab 1448 AH, shall commence
+from Friday, the 11" December, 2026.
+
+Gi
+Dr.Shahid-ur-Rehman
+Deputy Director
+
+The Manager,
+
+Printing Corporation of Pakistan Press,
+Karachi.
+```
+### https://mora.gov.pk/SiteImage/Misc/images/WhatsApp%20Image%202026-12-11%20at%2010_16_32%20AM.jpeg
+```
+TO BE PUBLISHED IN THE NEXT
+ISSUE OF THE GAZETTE OF PAKISTAN
+
+SEERA CEE UP FARIS TAN
+
+GOVERNMENT OF PAKISTAN
+MINISTRY OF RELIGIOUS AFFAIRS
+AND INTERFAITH HARMONY
+
+94
+
+Islamabad, the 10" December, 2026
+NOTIFICATION
+
+No. F. 10(1)/DD (0)/2016. In pursuance of the decision of the
+Chairman Central Ruet-e-Hilal Committee, in its meeting held today, the
+Federal Government in the Ministry of Religious Affairs and Interfaith
+Harmony Islamabad, hereby announces that the moon of Rajab 1448 AH
+
+has been sighted. Therefore, the 1“ Rajab 1448 AH, shall commence
+from Friday, the 11" December, 2026.
+
+Gi
+Dr.Shahid-ur-Rehman
+Deputy Director
+
+The Manager,
+
+Printing Corporation of Pakistan Press,
+Karachi.
+```
 ### https://mora.gov.pk/SiteImage/NewsEvents/2ndins_Last 081226.jpeg
 ```
 ای نے ‎Eb‏ 2021 عابت دوسری قط
@@ -318,79 +384,21 @@ decision of moon sighting or otherwise subsequently on the basis of information
 received to this end.
 4. The above contents of this letter may 
 ```
-### https://mora.gov.pk/SiteImage/NewsEvents/Procedure_COA.jpg
-```
-GOVERNMENT OF PAKISTAN
-MINISTRY OF RELIGIOUS AFFAIRS AND INTER-FAITH HARMONY
-
-عاد عاد عاد عا جا جاو
-
-SUBJECT: PROCEDURE FOR CHANGE OF OFFICE ADDRESS OF ZAIREEN GROUP
-ORGANIZERS (ZGOS)
-
-| am directed to state that in light of Clause-8(vi) of Ziareen Management Policy-
-2021, the Secretary, Ministry of Religious Affairs and Interfaith Harmony, has been pleased to
-approve the procedure for change of office address of registered/licensed Zaireen Group
-Organizers (ZGOs).
-
-2. Accordingly, all registered/licensed ZGOs intending to change their registered office
-address shall be required to follow the approved procedure and submit the requisite documents
-and application to the Ministry through the concerned Directorate of Hajj for further processing.
-
-3. The Directors (Hajj), Islamabad, Lahore, Karachi, Peshawar, Quetta and Multan are,
-therefore, requested to ensure implementation of the approved procedure in letter and spirit. They
-are also requested to facilitate the concerned ZGOs, undertake physical verification of the
-proposed office address, wherever required under the procedure, and forward the complete cases
-along with their verification reports to this Ministry for further necessary action.
-
-4. A copy of the approved procedure is enclosed herewith for information, guidance
-and strict compliance.
-
-Ashar Mahmood
-
-SO (Ziarat)
-
-Director (Hajj)lslamabad, Ministry of Religious Affairs and Inter-Faith Harmony(MORA),
-Islamabad
-
-Director (Hajj)Lahore, Ministry of Religious Affairs and
-```
-### https://mora.gov.pk/SiteImage/Misc/files/Procedure_COA.pdf
-```
-GOVERNMENT OF PAKISTAN                                     e)
-                 MINISTRY OF RELIGIOUS AFFAIRS AND INTER-FAITH HARMONY
-
-
-
-
-SUBJECT:    PROCEDURE FOR         CI{ANGE OF OFFICE ADDRESS OF ZAIREEN GROUP
-            oRGANTZERS (ZGOS)
-
-             I am directed to state that in light of Clause-8(vi) of Ziareen Management Policy-
-2021, the Secretary, Ministry of Religious Affairs and lnterfaith Harmony, has been pleased to
-approve the procedure for change of office address of registered/licensed Zaireen Group
-Organizers (ZGOs).
-
-2.            Accordingly, all registered/licensed ZGOs intending to change their registered office
-address shall be required to follow the approved procedure and submit the requisite documents
-and application to the Ministry through the concerned Directorate of Hajj for further processing.
-
-3.              The Directors (Hajj), lslamabad, Lahore, Karachi, Peshawar, Quetta and Multan are,
-therefore, requested to ensure implementation of the approved procedure in letter and spirit. They
-are also requested to facilitate the concerned ZGOs, undertake physical verification of the
-proposed office address, wherever required under the procedure, and forward the complete cases
-along with their verification reports to this Ministry for further necessary action.
-
-4.             A copy of the approved procedure is enclosed herewith for information, guidance
-and strict compliance
-
-
-
-
-                                                                       
-```
 
 ## Morocco (PDF statements on the home page)
+### - https://www.habous.gov.ma/assets/docs/khotba-2026-12-11.pdf
+```
+‫بسم هللا الرحمن الرحيم وصلى هللا وسلم على سيدنا محمد وآله وصحبه‬
+
+                       ‫خطبة ليوم ‪ 11‬دجنبر‪2026‬م‬
+
+                 ‫"اإلخالص في املعاملة والكسب الحالل"‬
+
+                     ‫‪-‬طيب الكسب وطيب الحياة‪-‬‬
+
+‫الحمد هلل الذي أحل لنا الطيبات‪ ،‬وجعل كسبها من وجوه الحالل‬
+‫ومن جملة
+```
 ### - https://www.habous.gov.ma/assets/docs/balagh-jaizat-hurufiya-11.pdf
 ```
 المملكة المغربية ‎FoRWALHHLHOLO‏
@@ -423,17 +431,6 @@ MENT -
 
 عرفت الساحة الفنية الخطية بالعالم العربي والإسلامي منذ ما يقرب من ثلاثين سنة ازدهارا
 کبیرا جسدته التظاهرات المتتالية كالمسابقات الدولية و
-```
-### - https://www.habous.gov.ma/assets/docs/khotba-2026-12-04.pdf
-```
-‫بسم هللا الرحمن الرحيم وصلى هللا وسلم على سيدنا محمد وآله وصحبه‬
-
-            ‫خطبة ليوم ‪ 24‬جمادى اآلخرة ‪1448‬هـ املو افق لـ ‪ 4‬دجنبر‪2026‬م‬
-
-     ‫"الوفاء بالعقود وأداء الحقوق من أمانة الدين إلى أمانة املعاملة"‬
-
-‫الحمد هلل رب العاملين‪ ،‬الرحمن الرحيم‪ ،‬ملك يوم الدين‪ ،‬نحمده‬
-‫تعالى ونستعي
 ```
 ### - https://www.habous.gov.ma/assets/docs/ilan-kafaa-mihaniya-2026.pdf
 ```
